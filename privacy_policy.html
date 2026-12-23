@@ -78,7 +78,7 @@
 <div class="container">
 
   <div class="update-date">
-    📅 Last Updated: April 28, 2026 &nbsp;|&nbsp; Effective Date: April 28, 2026
+    📅 Last Updated: December 23, 2026 &nbsp;|&nbsp; Effective Date: December 23, 2026
   </div>
 
   <p>
@@ -101,7 +101,8 @@
     <li>City or location you select for Panchangam calculations</li>
     <li>Language preference (Tamil, Telugu, or English)</li>
     <li>Notification preferences (on/off settings)</li>
-    <li>Name, phone number, and event details entered when booking Pandit Ji services</li>
+    <li>Name, phone number, Rasi, Nakshatra, city and preferred timing entered when booking Pandit Ji services</li>
+    <li>Notes you write in the App and, if you set a reminder on a note, the reminder time and reminder text</li>
   </ul>
 
   <strong style="font-size:14px;">b) Information Collected Automatically:</strong>
@@ -110,6 +111,8 @@
     <li>Device information (device type, operating system version)</li>
     <li>App crash reports and performance data</li>
     <li>Firebase Cloud Messaging (FCM) token for push notifications</li>
+    <li>A randomly generated anonymous identifier, created the first time you open the App
+        (see Section 4A below)</li>
   </ul>
 
   <div class="highlight">
@@ -127,6 +130,8 @@
     <li>To forward Pandit Ji booking details to the service provider via WhatsApp</li>
     <li>To improve app performance and fix bugs using analytics data</li>
     <li>To understand how users interact with the App</li>
+    <li>To count how many people use the App and in which language, using an anonymous identifier</li>
+    <li>To deliver the note reminders you set, even when the App is closed</li>
   </ul>
 
   <!-- 3 -->
@@ -138,8 +143,9 @@
   <ul>
     <li>Your name</li>
     <li>Phone number</li>
-    <li>Event type and date</li>
-    <li>Location or address</li>
+    <li>Service requested and preferred timing</li>
+    <li>Rasi and Nakshatra</li>
+    <li>City or town</li>
   </ul>
   <div class="highlight">
     📱 This data is <strong>NOT stored</strong> on our servers. It is sent directly
@@ -165,6 +171,29 @@
     <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a>.
   </p>
 
+  <!-- 4A -->
+  <h2>4A. Anonymous Usage Count, Reminders &amp; App Integrity</h2>
+  <p>
+    <strong>Anonymous usage count.</strong> When you open the App for the first time,
+    it creates a random identifier that is not linked to your name, phone number,
+    email address or location. It is stored on our server (Google Firebase) together
+    with your App language, App version and the date. We use it only to count how many
+    people use the App and in which language. We do not sell or share this information.
+  </p>
+  <p>
+    <strong>Note reminders.</strong> If you set a reminder on a note, your device's
+    notification token is stored on our server together with the reminder time and the
+    reminder text, only so that the reminder can be delivered to you. We do not use
+    this information for any other purpose.
+  </p>
+  <p>
+    <strong>App integrity.</strong> To protect our servers from misuse, the App uses
+    Firebase App Check with Google Play Integrity, which lets Google confirm that
+    requests come from the genuine App installed from Google Play. This is processed
+    by Google under its
+    <a href="https://policies.google.com/privacy" target="_blank">Privacy Policy</a>.
+  </p>
+
   <!-- 5 -->
   <h2>5. WhatsApp Sharing Feature</h2>
   <p>
@@ -180,9 +209,11 @@
   <!-- 6 -->
   <h2>6. Temple & Spiritual Content</h2>
   <p>
-    All temple details, Parihara information, Nakshatra data, and Panchangam
-    calculations are stored <strong>locally within the App</strong>. No personal
-    data is required to access this content.
+    Panchangam calculations and much of the Nakshatra and Rasi data are stored
+    <strong>locally within the App</strong>. Other content, such as temple details,
+    mantras, PDFs, images and announcements, is downloaded from our servers (Google
+    Firebase and Cloudinary) when you use the App. No personal data is required to
+    access this content.
   </p>
 
   <!-- 7 -->
@@ -190,7 +221,9 @@
   <ul>
     <li>Your preferences (city, language, notification settings) are stored
         locally on your device using secure storage</li>
-    <li>We do not maintain any external database of user personal information</li>
+    <li>We do not maintain a database of user profiles. The only user-related data on our
+        servers is the anonymous usage identifier and the reminder data described in
+        Section 4A</li>
     <li>All Firebase data is encrypted in transit using industry-standard SSL/TLS</li>
     <li>We do not sell, rent, or trade your personal information to third parties</li>
   </ul>
@@ -199,8 +232,10 @@
   <h2>8. Third-Party Services</h2>
   <p>Our App uses the following third-party services:</p>
   <ul>
-    <li><strong>Google Firebase</strong> — Analytics and Push Notifications
+    <li><strong>Google Firebase</strong> — Analytics, Push Notifications, content storage and App Check
         (<a href="https://policies.google.com/privacy">Privacy Policy</a>)</li>
+    <li><strong>Cloudinary</strong> — delivery of images and PDF files shown in the App
+        (<a href="https://cloudinary.com/privacy">Privacy Policy</a>)</li>
     <li><strong>WhatsApp</strong> — Pandit Ji contact and content sharing
         (<a href="https://www.whatsapp.com/legal/privacy-policy">Privacy Policy</a>)</li>
   </ul>
@@ -227,9 +262,11 @@
         preferences anytime in App Settings</li>
     <li><strong>Analytics Opt-out:</strong> You can opt out of Firebase Analytics
         by uninstalling the App</li>
-    <li><strong>Data Deletion:</strong> Since we do not store personal data on
-        our servers, there is nothing to delete. Uninstalling the App removes
-        all locally stored preferences</li>
+    <li><strong>Data Deletion:</strong> Uninstalling the App removes all locally stored
+        preferences and notes. The anonymous usage identifier is random and is not linked
+        to you, so it cannot be traced back to you. A reminder stored on our server is
+        removed when you delete that note in the App. To ask about any other data,
+        write to us at the email address below</li>
   </ul>
 
   <!-- 11 -->
@@ -261,7 +298,7 @@
 </div>
 
 <footer>
-  © 2026 Vedha Panchangam — Umashankar Sridharan. All rights reserved.
+  © 2026–2027 Vedha Panchangam — Umashankar Sridharan. All rights reserved.
 </footer>
 
 </body>
